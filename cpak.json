@@ -4,7 +4,7 @@
   "name": "Modrinth App",
   "description": "Install and manage Minecraft content.",
   "version": "0.21.2",
-  "image": "ghcr.io/containerpak/modrinth@sha256:4256b6b6a84328335705ea08bce7862c62a451bd084d5cdc3f4cdb4268f26778",
+  "image": "ghcr.io/containerpak/modrinth@sha256:cc086db60ed790c263dd3fff6dd7c0b7ba78b8dc35668ee8d8eda9a575bae9a0",
   "binaries": [
     "/usr/bin/ModrinthApp"
   ],
